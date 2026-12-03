@@ -58,10 +58,10 @@ nuovo = dict(dato(d, ordine1[1])); nuovo.update(slug='99-episodio-di-prova', you
 json.dump(nuovo, open(os.path.join(d, 'dati/video/99-episodio-di-prova.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 f = dict(tutti); f['PROVA_NUOVO'] = False
 c, o = gira(d, f)
-vedi('8 · episodio nuovo ancora privato: fuori dalla home, la pagina esiste e dice che esce', c == 0 and '99-episodio-di-prova' not in home(d) and 'Il video esce su YouTube' in open(os.path.join(d, 'video/99-episodio-di-prova/index.html'), encoding='utf-8').read(), o[-300:])
+vedi('8 · episodio nuovo ancora privato: fuori dalla home e senza pagina', c == 0 and '99-episodio-di-prova' not in home(d) and not os.path.exists(os.path.join(d, 'video/99-episodio-di-prova')), o[-300:])
 f['PROVA_NUOVO'] = {'title': 'Episodio di prova'}
 c, o = gira(d, f)
-vedi('9 · diventa pubblico: primo in home, senza date scritte a mano', c == 0 and home(d)[0] == '99-episodio-di-prova' and dato(d, '99-episodio-di-prova').get('pubblico_dal'), o[-300:])
+vedi('9 · diventa pubblico: primo in home, pagina fatta, senza date scritte a mano', c == 0 and home(d)[0] == '99-episodio-di-prova' and os.path.exists(os.path.join(d, 'video/99-episodio-di-prova/index.html')) and dato(d, '99-episodio-di-prova').get('pubblico_dal'), o[-300:])
 # una fonte non pubblicabile in un episodio
 y = ordine1[3]; v = dato(d, y); (v.get('capitoli') or [{'fonti': v.setdefault('fonti_ricerca', [])}])[0]['fonti'].append({'titolo': 'TODO da verificare', 'url': 'https://example.com'})
 json.dump(v, open(os.path.join(d, 'dati/video', y + '.json'), 'w', encoding='utf-8'), ensure_ascii=False)
@@ -69,11 +69,12 @@ f = dict(tutti); f['PROVA_NUOVO'] = {'title': 'Episodio di prova'}; f[ID[ordine1
 c, o = gira(d, f)
 vedi('10 · un episodio con una fonte sbagliata: codice 1, resta in home come prima, gli altri si aggiornano lo stesso', c == 1 and 'FONTE NON PUBBLICABILE' in o and y in home(d) and 'Altro titolo nuovo' in open(os.path.join(d, 'index.html'), encoding='utf-8').read(), o[-400:])
 # quattro ritirati insieme: blocco; con la conferma passano
+QUATTRO = ordine1[6:10] if len(ordine1) >= 10 else ordine1[-4:]      # 03/12/2026: con pochi video pubblici si prendono gli ultimi quattro
 f = dict(tutti); f['PROVA_NUOVO'] = {'title': 'Episodio di prova'}
-for s in ordine1[6:10]: f[ID[s]] = False
+for s in QUATTRO: f[ID[s]] = False
 c, o = gira(d, f)
-vedi('11 · quattro video negati insieme: codice 2, niente toccato', c == 2 and all(os.path.exists(os.path.join(d, 'video', s, 'index.html')) for s in ordine1[6:10]), o[-300:])
+vedi('11 · quattro video negati insieme: codice 2, niente toccato', c == 2 and all(os.path.exists(os.path.join(d, 'video', s, 'index.html')) for s in QUATTRO), o[-300:])
 c, o = gira(d, f, CASATO_CONFERMA_RITIRATI='1')
-vedi('12 · gli stessi quattro con la conferma: ritirati', all(not os.path.exists(os.path.join(d, 'video', s)) for s in ordine1[6:10]) and not set(ordine1[6:10]) & set(home(d)), o[-300:])
+vedi('12 · gli stessi quattro con la conferma: ritirati', all(not os.path.exists(os.path.join(d, 'video', s)) for s in QUATTRO) and not set(QUATTRO) & set(home(d)), o[-300:])
 shutil.rmtree(d)
 print(f'{ok} controlli ok, {ko} falliti'); sys.exit(1 if ko else 0)

@@ -22,6 +22,8 @@ non è raggiungibile e per scrivere sulla pagina quando esce. CASATO_YT=0 per no
     Se sono voluti: CASATO_CONFERMA_RITIRATI=1.
   - Un episodio con una fonte non pubblicabile non ferma più il sito: resta com'era (o fuori, se non c'era) e il giro finisce in errore (codice 1) dopo aver aggiornato gli altri.
   - Rete di sicurezza: se la home nuova ha meno episodi di prima senza che siano ritirati o spenti a mano, codice 2.
+03/12/2026 (Alessandro): un video non ancora pubblico su YouTube non ha pagina (prima aveva una pagina «esce a breve», raggiungibile dal link).
+  La pagina nasce al primo giro in cui YouTube lo dà pubblico. Vale anche per i dati caricati prima dell'uscita: restano nei dati e basta.
 24/10/2026: il canale racconta le famiglie. In home il motto, prima le famiglie e poi la serie dei cognomi (campo `serie`: «famiglie», default, o «cognomi»). Stile: TEMA=notte (default) o carta.
 """
 import html, json, os, glob, shutil, datetime, re, sys
@@ -289,7 +291,7 @@ def main():
     if len(negati) > RITIRATI_MAX and os.environ.get('CASATO_CONFERMA_RITIRATI') != '1':
         _BLOCCO[0] = True
         errori.append(f"BLOCCO: YouTube dice non pubblici {len(negati)} video che erano pubblici ({', '.join(v['slug'][:28] for v in negati[:6])}…): più di {RITIRATI_MAX} insieme, non si tocca niente. Se è voluto: rilanciare con CASATO_CONFERMA_RITIRATI=1")
-    ritirati_ora = []; fuori_voluti = set()
+    ritirati_ora = []; fuori_voluti = set(); in_attesa = []
     for f, v in dati:
         cambiato = False; d = os.path.join(QUI, 'video', v['slug']); t = f[:-5] + '.jpg'
         s = chiedi(v)
@@ -314,6 +316,9 @@ def main():
             errori += ['FONTE NON PUBBLICABILE: ' + x for x in ef]
             if os.path.exists(os.path.join(d, 'index.html')): vids.append(v)
             continue
+        if not uscito(v):      # 03/12/2026 (Alessandro): un video non ancora pubblico non ha pagina; nasce quando YouTube lo dà pubblico
+            if os.path.isdir(d): shutil.rmtree(d)
+            in_attesa.append(v); continue
         os.makedirs(d, exist_ok=True)
         if os.path.exists(t): shutil.copy(t, os.path.join(d, 'thumb.jpg'))
         open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(pagina(v)); vids.append(v)
@@ -333,7 +338,7 @@ def main():
     oggi = datetime.date.today().isoformat()
     sm = ''.join(f"<url><loc>{BASE}/video/{v['slug']}/</loc><lastmod>{(v.get('pubblico_dal') or v.get('data') or oggi)[:10]}</lastmod></url>" for v in pub)
     open(os.path.join(QUI, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}/</loc></url>{sm}</urlset>')
-    attesa = [f"{v['slug'][:40]} ({quando(v)})" for v in vids if not uscito(v)]
+    attesa = [f"{v['slug'][:40]} ({quando(v)})" for v in in_attesa]
     if os.environ.get('GITHUB_ACTIONS'):   # visibile nelle annotazioni della run
         risp = sum(1 for x in _STATO_YT.values() if x is not None)
         print(f"::notice title=YouTube::{risp} video su {len(_STATO_YT)} verificati su YouTube; in home {len(pub)}")
