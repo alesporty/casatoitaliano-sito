@@ -1,0 +1,676 @@
+{
+  "titolo": "Perché in Sardegna si vive fino a cent'anni (e perché sta finendo)",
+  "slug": "perche-in-sardegna-si-vive-fino-a-cent-anni-e-perche-sta-finendo",
+  "link": "https://casatoitaliano.it/video/perche-in-sardegna-si-vive-fino-a-cent-anni-e-perche-sta-finendo/",
+  "youtube_id": null,
+  "materiali": {
+    "reali": [
+      {
+        "titolo": "Ales Dom Fassade",
+        "autore": "GeoSearch Italia",
+        "licenza": "CC BY 2.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Ales_Dom_Fassade.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Archivio di Stato Cagliari 20211116",
+        "autore": "A ntv",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Archivio_di_Stato_Cagliari_20211116.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Baunei afternoon",
+        "autore": "Vid Pogacnik",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Baunei_afternoon.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Cagliari Panorama 02",
+        "autore": "cristianocani",
+        "licenza": "CC BY 2.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Cagliari_Panorama_02.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Catena del Marghine-Goceano (01)",
+        "autore": "Gianni Careddu",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Catena_del_Marghine-Goceano_(01).jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "City of London, seen from Tower Bridge",
+        "autore": "Tristan Surtel",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:City_of_London,_seen_from_Tower_Bridge.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Codula di Luna P1012035mod",
+        "autore": "JYB Devot",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Codula_di_Luna_P1012035mod.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Collinas - Panorama (01)",
+        "autore": "Gianni Careddu",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Collinas_-_Panorama_(01).jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Corsica Bonifacio Ville haute",
+        "autore": "Isiwal",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Corsica_Bonifacio_Ville_haute.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Gennargentu granite 1996",
+        "autore": "JopkeB",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Gennargentu_granite_1996.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Gennargentu view 1996",
+        "autore": "JopkeB",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Gennargentu_view_1996.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Hms-quad",
+        "autore": "The original uploader was JosephBarillari at English Wikipedia .",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Hms-quad.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Hunza valley Pakistan 06",
+        "autore": "Saleha22",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Hunza_valley_Pakistan_06.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Louvain-la-Neuve Halles",
+        "autore": "vedi pagina Commons",
+        "licenza": "CC BY-SA 2.5",
+        "link": "https://commons.wikimedia.org/wiki/File:Louvain-la-Neuve_Halles.JPG",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "M. sa Perda e'Liana (1293m) - panoramio",
+        "autore": "Michael Karavanov",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:M._sa_Perda_e%27Liana_(1293m)_-_panoramio.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Miami Beach - Ocean Drive (2023)",
+        "autore": "P. Hughes",
+        "licenza": "CC BY 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Miami_Beach_-_Ocean_Drive_(2023).jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Naha Okinawa Japan Naha-City-Hall-01",
+        "autore": "CEphoto, Uwe Aranas",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Naha-City-Hall-01.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Nas beach Ikaria, Greece",
+        "autore": "Leeturtle",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nas_beach_Ikaria,_Greece.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Orrunori Talana, vista Altopiano e Arbatax",
+        "autore": "Enzo Encius",
+        "licenza": "CC BY 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Orrunori_Talana,_vista_Altopiano_e_Arbatax.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Ospedale San Raffaele, 2013",
+        "autore": "Mystère Martin",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Ospedale_San_Raffaele,_2013.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Perdasdefogu",
+        "autore": "Murgiama",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Perdasdefogu.JPG",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Pistacia lentiscus g2",
+        "autore": "vedi pagina Commons",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Pistacia_lentiscus_g2.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Port of Saint-Tropez 1",
+        "autore": "Arnaud 25",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Port_of_Saint-Tropez_1.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Porto Cervo Hafen",
+        "autore": "Superbass",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Porto_Cervo_Hafen.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Ritratto: Dan Buettner",
+        "autore": "Ed Schipul",
+        "licenza": "CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/",
+        "link": "https://commons.wikimedia.org/wiki/File:DanBuettnerOct10.jpg",
+        "fonte": "ritratto fornito"
+      },
+      {
+        "titolo": "Ritratto: Michel Poulain",
+        "autore": "Themindoftheuniverse",
+        "licenza": "CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/",
+        "link": "https://commons.wikimedia.org/wiki/File:Michel_Poulain.png",
+        "fonte": "ritratto fornito"
+      },
+      {
+        "titolo": "San Vincenzo Orroli",
+        "autore": "piantisergio",
+        "licenza": "CC BY 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:San_Vincenzo_Orroli.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Sardinien larusei",
+        "autore": "vedi pagina Commons",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Sardinien_larusei.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Talana Orrunori, vista Gennargentu",
+        "autore": "Enzo Encius",
+        "licenza": "CC BY 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Talana_Orrunori,_vista_Gennargentu.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Universität Piazza Universita Sassari",
+        "autore": "Herbert wie",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Universit%C3%A4t_Piazza_Universita_Sassari.JPG",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "View of Reykjavík from Hallgrímskirkja, 20230507 1227 5715",
+        "autore": "Jakub Hałun",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja,_20230507_1227_5715.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Vilcabamba Ecuador261",
+        "autore": "Arabsalam",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Vilcabamba_Ecuador261.JPG",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Villagrande Strisaili - panoramio",
+        "autore": "trolvag",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Villagrande_Strisaili_-_panoramio.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Villagrande Strisaili - panoramio (1)",
+        "autore": "trolvag",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Villagrande_Strisaili_-_panoramio_(1).jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Vista di Nuoro dal monte Ortobene",
+        "autore": "Max.oppo",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Vista_di_Nuoro_dal_monte_Ortobene.JPG",
+        "fonte": "Wikimedia Commons"
+      }
+    ],
+    "foto_siti_ufficiali": [
+      {
+        "dominio": "comune.bolotana.nu.it",
+        "nome": "Comune di Bolotana",
+        "riga": "Foto: Comune di Bolotana (comune.bolotana.nu.it)"
+      },
+      {
+        "dominio": "comune.orroli.su.it",
+        "nome": "Comune di Orroli",
+        "riga": "Foto: Comune di Orroli (comune.orroli.su.it)"
+      },
+      {
+        "dominio": "comune.seulo.ca.it",
+        "nome": "Comune di Seulo",
+        "riga": "Foto: Comune di Seulo (comune.seulo.ca.it)"
+      },
+      {
+        "dominio": "comune.tiana.nu.it",
+        "nome": "Comune di Tiana",
+        "riga": "Foto: Comune di Tiana (comune.tiana.nu.it)"
+      },
+      {
+        "dominio": "comune.villagrandestrisaili.og.it",
+        "nome": "Comune di Villagrande Strisaili",
+        "riga": "Foto: Comune di Villagrande Strisaili (comune.villagrandestrisaili.og.it)"
+      },
+      {
+        "dominio": "guinnessworldrecords.com",
+        "nome": "Guinness World Records",
+        "riga": "Foto: Guinness World Records (guinnessworldrecords.com)"
+      }
+    ],
+    "generati": {
+      "immagini": 113,
+      "clip": 41,
+      "modello": "gpt_image_2_5",
+      "modello_clip": "seedance_2_0_mini"
+    },
+    "motion": 274,
+    "dati_mappe": []
+  },
+  "standard": 2,
+  "racconta": "In alcuni paesi di montagna della Sardegna arrivare a cent'anni è più frequente che quasi ovunque al mondo, e gli uomini vivono quasi quanto le donne. Seguiamo la storia dei centenari sardi dai registri parrocchiali fino a oggi: chi li ha contati, che cosa mangiavano, quanto pesano i geni, la famiglia e la salita di ogni giorno, come la «zona blu» è diventata un marchio, il ricercatore che non ci crede e i segni che quel primato si sta spegnendo.",
+  "capitoli": [
+    {
+      "titolo": "I paesi dei centenari",
+      "fonti": [
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "Seulo, il paese più longevo del mondoSoprannomi e segreti del paese dei record",
+          "data": "",
+          "url": "https://www.unionesarda.it/news/seulo-il-paese-piu-longevo-del-mondosoprannomi-e-segreti-del-paese-dei-record-s3w90ecz"
+        },
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "The Longevity Observatory certifies Teulada: «It is a land of centenarians»",
+          "data": "",
+          "url": "https://www.unionesarda.it/en/sardinia/the-longevity-observatory-certifies-teulada-it-is-a-land-of-centenarians-rznsqn4y"
+        },
+        {
+          "testata": "Max Planck Institute for Demographic Research",
+          "titolo": "Demographic Research Monographs: Supercentenarians, capitolo 1",
+          "data": "",
+          "url": "https://www.demogr.mpg.de/books/drm/007/1-1.pdf"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Villagrande Strisaili",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Villagrande_Strisaili"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Zona blu",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Zona_blu"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Blue zone",
+          "data": "",
+          "url": "https://en.wikipedia.org/wiki/Blue_zone"
+        }
+      ]
+    },
+    {
+      "titolo": "La lapide sbagliata",
+      "fonti": [
+        {
+          "testata": "Max Planck Institute for Demographic Research",
+          "titolo": "Demographic Research Monographs: Supercentenarians, capitolo 1",
+          "data": "",
+          "url": "https://www.demogr.mpg.de/books/drm/007/1-1.pdf"
+        }
+      ]
+    },
+    {
+      "titolo": "Dove si arriva a cent'anni",
+      "fonti": [
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "Seulo, il paese più longevo del mondoSoprannomi e segreti del paese dei record",
+          "data": "",
+          "url": "https://www.unionesarda.it/news/seulo-il-paese-piu-longevo-del-mondosoprannomi-e-segreti-del-paese-dei-record-s3w90ecz"
+        },
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "The Longevity Observatory certifies Teulada: «It is a land of centenarians»",
+          "data": "",
+          "url": "https://www.unionesarda.it/en/sardinia/the-longevity-observatory-certifies-teulada-it-is-a-land-of-centenarians-rznsqn4y"
+        },
+        {
+          "testata": "Voice of America",
+          "titolo": "Sardinian Centenarians Studied By Scientists - 2002-01-14",
+          "data": "",
+          "url": "https://www.voanews.com/a/a-13-a-2002-01-14-23-sardinian-66265517/539406.html"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Zona blu",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Zona_blu"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Blue zone",
+          "data": "",
+          "url": "https://en.wikipedia.org/wiki/Blue_zone"
+        }
+      ]
+    },
+    {
+      "titolo": "Uomini che vivono quanto le donne",
+      "fonti": [
+        {
+          "testata": "KTVZ / Stacker",
+          "titolo": "Everywhere on Earth, women outlive men. Except in one corner of Sardinia - KTVZcircle-arrowPlay ButtonStop Buttonchevron-rightchevron-leftchevron-upsearchwarningchevron-left-skinnychevron-right-skinnyxclockcalendarplay-buttoncancel-circleusertwitterfacebookyoutubeinstagramemaillinkedin",
+          "data": "",
+          "url": "https://ktvz.com/stacker-international/2026/07/21/everywhere-on-earth-women-outlive-men-except-in-one-corner-of-sardinia"
+        },
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "Supercentenari d’Italia, la carta in più delle donne | L'Unione Sarda",
+          "data": "",
+          "url": "https://www.unionesarda.it/3-minuti-con/supercentenari-ditalia-la-carta-in-piu-delle-donne-cl08qvoe"
+        },
+        {
+          "testata": "LongeviQuest",
+          "titolo": "Antonio Todde - LongeviQuest",
+          "data": "",
+          "url": "https://longeviquest.com/supercentenarian/antonio-todde/"
+        },
+        {
+          "testata": "PubMed Central",
+          "titolo": "A Population Where Men Live As Long As Women: Villagrande Strisaili, Sardinia Lock",
+          "data": "",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3205712/"
+        },
+        {
+          "testata": "The Globe and Mail",
+          "titolo": "Oldest man lives like a king, study finds - The Globe and Mail",
+          "data": "",
+          "url": "https://www.theglobeandmail.com/amp/news/national/oldest-man-lives-like-a-king-study-finds/article4150223/"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Antonio Todde",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Antonio_Todde"
+        }
+      ]
+    },
+    {
+      "titolo": "La strada in salita",
+      "fonti": [
+        {
+          "testata": "Blitz Quotidiano",
+          "titolo": "Fai fatica fisica e bevi poco: vivrai a lungo - Blitzquotidiano.it",
+          "data": "",
+          "url": "https://archivio.blitzquotidiano.it/archivio/fai-fatica-fisica-e-bevi-poco-vivrai-a-lungo-1097430"
+        },
+        {
+          "testata": "Nutrition, Metabolism & Cardiovascular Diseases",
+          "titolo": "Artikkel%20Pes%20Poulain%20Extremelongevity_sardinia_2013.pdf",
+          "data": "",
+          "url": "https://www.tlu.ee/sites/default/files/Instituudid/%C3%9CTI/EDK/PDF%20failid/Artikkel%20Pes%20Poulain%20Extremelongevity_sardinia_2013.pdf"
+        }
+      ]
+    },
+    {
+      "titolo": "Che cosa c'era in tavola",
+      "fonti": [
+        {
+          "testata": "Decanter",
+          "titolo": "Sardinian wine may hold key to longevity | DecanterDecanter logo blackDecanter logo black",
+          "data": "",
+          "url": "https://www.decanter.com/wine-news/sardinian-wine-may-hold-key-to-longevity-105696/"
+        },
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "Dieta a base di pane, vino e formaggio:ecco il segreto dei 363 centenari sardi",
+          "data": "",
+          "url": "https://www.unionesarda.it/news-sardegna/dieta-a-base-di-pane-vino-e-formaggio-ecco-il-segreto-dei-363-centenari-sardi-dslcxs1z"
+        },
+        {
+          "testata": "PubMed Central",
+          "titolo": "Evolution of the Dietary Patterns across Nutrition Transition in the Sardinian Longevity Blue Zone and Association with Health Indicators in the Oldest Old Lock",
+          "data": "",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146058/"
+        }
+      ]
+    },
+    {
+      "titolo": "Una questione di sangue?",
+      "fonti": [
+        {
+          "testata": "Max Planck Institute for Demographic Research",
+          "titolo": "Family clustering in Sardinian longevity: A genealogical approach",
+          "data": "",
+          "url": "https://www.demogr.mpg.de/publications/files/2953_1202142382_1_sdarticle.pdf"
+        },
+        {
+          "testata": "National Institute on Aging",
+          "titolo": "The SardiNIA Project",
+          "data": "",
+          "url": "https://sardinia.irp.nia.nih.gov/"
+        },
+        {
+          "testata": "Panorama",
+          "titolo": "L'isola dove il tempo si è fermato",
+          "data": "",
+          "url": "https://www.panorama.it/tempo-libero/viaggi/centenari-sardegna"
+        },
+        {
+          "testata": "PLOS ONE",
+          "titolo": "Y-Chromosome Based Evidence for Pre-Neolithic Origin of the Genetically Homogeneous but Diverse Sardinian Population: Inference for Association Scans | PLOS One",
+          "data": "",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0001430"
+        },
+        {
+          "testata": "Scientific Reports",
+          "titolo": "Lack of association between common polymorphisms associated with successful aging and longevity in the population of Sardinian Blue Zone | Scientific ReportsClose bannerClose banner",
+          "data": "",
+          "url": "https://www.nature.com/articles/s41598-024-80497-w"
+        }
+      ]
+    },
+    {
+      "titolo": "I nove fratelli di Perdasdefogu",
+      "fonti": [
+        {
+          "testata": "Ara",
+          "titolo": "Perdasdefogu, el pueblo del mundo con más centenariosAraAra",
+          "data": "",
+          "url": "https://es.ara.cat/internacional/perdasdefogu-pueblo-mundo-centenarios_1_4450630.html"
+        },
+        {
+          "testata": "Avvenire",
+          "titolo": "Il segreto dei centenari sardi",
+          "data": "",
+          "url": "https://www.avvenire.it/attualita/pagine/il-segreto-dei-centenari-sardi"
+        },
+        {
+          "testata": "Avvenire",
+          "titolo": "Delia, Adolfo e una vita lunga. I segreti dei centenari sardi",
+          "data": "",
+          "url": "https://www.avvenire.it/attualita/delia-adolfo-e-una-vita-lunga-i-segreti-dei-centenari-sardi_70854"
+        },
+        {
+          "testata": "Corriere della Sera",
+          "titolo": "I pi� longevi al mondo: nove fratelli, 818 anni - Corriere.it",
+          "data": "",
+          "url": "https://www.corriere.it/cronache/12_agosto_21/i-piu-anziani-del-mondo-pinna_db72db4c-eb51-11e1-86c1-4eb4011ad571.shtml"
+        },
+        {
+          "testata": "Guinness World Records",
+          "titolo": "Meet the incredible Melis family - brothers and sisters with a combined age of 818! | Guinness World Records",
+          "data": "",
+          "url": "https://guinnessworldrecords.com/news/2012/8/meet-the-incredible-melis-family-brothers-and-sisters-with-a-combined-age-of-818-44404"
+        },
+        {
+          "testata": "Io Donna",
+          "titolo": "Nei Guinness della longevità c'è un paese sardo | iO Donna",
+          "data": "",
+          "url": "https://www.iodonna.it/attualita/costume-e-societa/2022/05/31/un-comune-sardo-nel-guinness-della-longevita/"
+        },
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "Centenari, Perdasdefogu nel Guinness World Records: è il paese con la più alta concentrazione di centenari al mondo",
+          "data": "",
+          "url": "https://www.unionesarda.it/cultura/perdasdefogu-da-guinness-e-il-paese-con-la-piu-alta-concentrazione-di-centenari-al-mondo-w70exbax"
+        },
+        {
+          "testata": "The Christian Science Monitor",
+          "titolo": "Centenarian sister helps Sardinian siblings set world record - CSMonitor.com",
+          "data": "",
+          "url": "https://www.csmonitor.com/World/Global-News/2012/0822/Centenarian-sister-helps-Sardinian-siblings-set-world-record"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Perdasdefogu",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Perdasdefogu"
+        }
+      ]
+    },
+    {
+      "titolo": "La zona blu diventa un marchio",
+      "fonti": [
+        {
+          "testata": "Agenda Digitale",
+          "titolo": "Ricerca e protezione dei dati: cosa ci insegna la vicenda della biobanca genetica dell’Ogliastra - Agenda Digitale",
+          "data": "",
+          "url": "https://www.agendadigitale.eu/sicurezza/privacy/ricerca-e-protezione-dei-dati-cosa-ci-insegna-la-vicenda-della-biobanca-genetica-dellogliastra/"
+        },
+        {
+          "testata": "Avvenire",
+          "titolo": "Sul Dna dei sardi un bio-intrigo globale",
+          "data": "",
+          "url": "https://www.avvenire.it/vita-e-cura/sul-dna-dei-sardi-un-bio-intrigo-globale_25312"
+        },
+        {
+          "testata": "BioSpace (comunicato Tiziana Life Sciences)",
+          "titolo": "Tiziana Life Sciences Plc Acquires A Unique Bio-Repository From Shardna Spa And Establishes Longevia Genomics Srl, A Sardinian Based Subsidiary To Further Enhance And Develop Its Portfolio - BioSpace",
+          "data": "",
+          "url": "https://www.biospace.com/tiziana-life-sciences-plc-acquires-a-unique-bio-repository-from-b-shardna-spa-b-and-establishes-b-longevia-genomics-srl-b-a-sardinian-based-sub"
+        },
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "Il gran ballo della longevità: la verità sui centenari della Sardegna",
+          "data": "",
+          "url": "https://www.unionesarda.it/3-minuti-con/il-gran-ballo-della-longevita-mg7o8o8m"
+        },
+        {
+          "testata": "Monocle",
+          "titolo": "Dan Buettner is the longevity optimist bringing blue-zone lifestyles to the US - Monocle",
+          "data": "",
+          "url": "https://monocle.com/affairs/health/dan-buettner-is-the-longevity-optimist-bringing-blue-zone-lifestyles-to-the-us/"
+        }
+      ]
+    },
+    {
+      "titolo": "Il ricercatore che non ci crede",
+      "fonti": [
+        {
+          "testata": "Al Jazeera",
+          "titolo": "The secret of ‘Blue Zones’ where people reach 100? Fake data, says academic | Science and Technology News | Al JazeeraplayShow navigation menuplaysearchcaret-leftcaret-rightshare-nodesfacebookxwhatsapp-strokecopylinkgoogleinfoaj-logoaj-logoaj-logofacebooktwitteryoutubeinstagram-colored-outlinerssblueskytiktok-colored-outline",
+          "data": "",
+          "url": "https://www.aljazeera.com/news/2024/9/26/the-secret-of-blue-zones-where-people-reach-100-fake-data-says-academic"
+        },
+        {
+          "testata": "EurekAlert! (AAAS)",
+          "titolo": "Scientific validity of blue zones longevity research confirmed | EurekAlert!",
+          "data": "",
+          "url": "https://www.eurekalert.org/news-releases/1111189"
+        },
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "The Daily Mail and the criticisms of the \"Blue Zone\" of the centenarians of Sardinia, the response of Dr. Giovanni Pes",
+          "data": "",
+          "url": "https://www.unionesarda.it/en/sardinia/the-daily-mail-and-the-criticism-of-sardinia39-s-quot-blue-zonequot-dr-giovanni-pes-unfounded-news-here-is-the-dataquot-sxz1cn6t"
+        },
+        {
+          "testata": "Popular Science",
+          "titolo": "Do people in blue zones actually live longer? | Popular Science",
+          "data": "",
+          "url": "https://www.popsci.com/health/do-people-in-blue-zones-actually-live-longer/"
+        },
+        {
+          "testata": "PubMed Central",
+          "titolo": "The validity of Blue Zones demography: a response to critiques Lock",
+          "data": "",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12709677/"
+        }
+      ]
+    },
+    {
+      "titolo": "Le zone blu che si spengono",
+      "fonti": [
+        {
+          "testata": "Focus",
+          "titolo": "Scoperta una nuova zona blu in Sardegna: Bolotana - Focus.it",
+          "data": "",
+          "url": "https://www.focus.it/scienza/salute/scoperta-una-nuova-zona-blu-in-sardegna-bolotana"
+        },
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "Dieta a base di pane, vino e formaggio:ecco il segreto dei 363 centenari sardi",
+          "data": "",
+          "url": "https://www.unionesarda.it/news-sardegna/dieta-a-base-di-pane-vino-e-formaggio-ecco-il-segreto-dei-363-centenari-sardi-dslcxs1z"
+        },
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "The Daily Mail and the criticisms of the \"Blue Zone\" of the centenarians of Sardinia, the response of Dr. Giovanni Pes",
+          "data": "",
+          "url": "https://www.unionesarda.it/en/sardinia/the-daily-mail-and-the-criticism-of-sardinia39-s-quot-blue-zonequot-dr-giovanni-pes-unfounded-news-here-is-the-dataquot-sxz1cn6t"
+        },
+        {
+          "testata": "L'Unione Sarda",
+          "titolo": "Ogliastra, il buco nero dello spopolamento | L'Unione Sarda",
+          "data": "",
+          "url": "https://www.unionesarda.it/3-minuti-con/ogliastra-il-buco-nero-dello-spopolamento-oqdtxud4"
+        },
+        {
+          "testata": "Popular Science",
+          "titolo": "Do people in blue zones actually live longer? | Popular Science",
+          "data": "",
+          "url": "https://www.popsci.com/health/do-people-in-blue-zones-actually-live-longer/"
+        },
+        {
+          "testata": "PubMed Central",
+          "titolo": "The validity of Blue Zones demography: a response to critiques Lock",
+          "data": "",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12709677/"
+        }
+      ]
+    }
+  ],
+  "fonti_generali": [],
+  "righe_tolte": [],
+  "regione": "Sardegna",
+  "pubblica": true
+}
