@@ -13,6 +13,7 @@ Le pagine generate (`index.html`, `video/`, `404.html`, `sitemap.xml`, `assets/s
 Vince su quanto scritto sotto dove dice cose diverse.
 - **Chi produce un episodio carica solo i dati**: `dati/video/<slug>.json` (con `youtube_id`, `numero`, `regione`, `serie`) e `dati/video/<slug>.jpg`, poi commit e push su `main`. Non serve lanciare `build.py` né scrivere `data` e `uscita`: l'Action parte da sola al push e ogni mezz'ora.
 - **Un video non ancora pubblico non ha pagina** (03/12/2026): i suoi dati restano in `dati/video/`, la pagina nasce al primo giro in cui YouTube lo dà pubblico. La pagina «il video esce…» non esiste più.
+- **Eccezione a mano** (16/12/2026): con `"pagina_anticipata": true` nei dati la pagina esce subito, con scritto «Il video esce su YouTube a breve» e senza link al video. In home e nella sitemap entra comunque solo quando il video è pubblico. Si usa solo se lo chiede Alessandro.
 - **Il sito ricorda YouTube.** La prima volta che YouTube dice che il video è pubblico, `build.py` scrive nei dati `pubblico_dal`. Da lì l'episodio è in home anche se YouTube non risponde. L'ordine in home è `pubblico_dal`.
 - **Titolo e copertina** si leggono da YouTube a ogni giro: cambiati in Studio, cambiano sul sito.
 - **Video passato in privato o tolto**: esce dalla home e dalla sitemap e la sua pagina viene cancellata (404); nei dati resta `ritirato_dal`. Se torna pubblico, torna tutto.

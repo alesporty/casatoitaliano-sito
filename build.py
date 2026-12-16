@@ -316,7 +316,7 @@ def main():
             errori += ['FONTE NON PUBBLICABILE: ' + x for x in ef]
             if os.path.exists(os.path.join(d, 'index.html')): vids.append(v)
             continue
-        if not uscito(v):      # 03/12/2026 (Alessandro): un video non ancora pubblico non ha pagina; nasce quando YouTube lo dà pubblico
+        if not uscito(v) and v.get('pagina_anticipata') is not True:      # 16/12/2026 (Alessandro, EP69): `pagina_anticipata: true` nei dati fa uscire la pagina prima del video; home e sitemap aspettano YouTube · 03/12/2026 (Alessandro): un video non ancora pubblico non ha pagina; nasce quando YouTube lo dà pubblico
             if os.path.isdir(d): shutil.rmtree(d)
             in_attesa.append(v); continue
         os.makedirs(d, exist_ok=True)
