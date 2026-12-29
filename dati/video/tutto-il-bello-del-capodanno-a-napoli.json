@@ -1,0 +1,640 @@
+{
+  "titolo": "Tutto il bello del Capodanno a Napoli",
+  "slug": "tutto-il-bello-del-capodanno-a-napoli",
+  "link": "https://casatoitaliano.it/video/tutto-il-bello-del-capodanno-a-napoli/",
+  "youtube_id": "3QhnRIdElhk",
+  "materiali": {
+    "reali": [
+      {
+        "titolo": "Antichi numeri della tombola",
+        "autore": "Enzo Rippa",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Antichi_numeri_della_tombola.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Cappella Sansevero",
+        "autore": "IlSistemone",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Cappella_Sansevero.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Cappella Sansevero (15041603867)",
+        "autore": "David Sivyer from United Kingdom",
+        "licenza": "CC BY-SA 2.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Cappella_Sansevero_(15041603867).jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Chiesa santantimo",
+        "autore": "Sedicinoni",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Chiesa_santantimo.JPG",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Fireworks in Naples (2007)",
+        "autore": "Antonio Manfredonio",
+        "licenza": "CC BY-SA 2.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Naples_(2007).jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Fireworks in Naples - Mergellina (2007)",
+        "autore": "Antonio Manfredonio",
+        "licenza": "CC BY-SA 2.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Naples_-_Mergellina_(2007).jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Harbour of Mergellina - gulf of Naples",
+        "autore": "vick1111",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Harbour_of_Mergellina_-_gulf_of_Naples.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Lungomare View",
+        "autore": "ASaber91",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Lungomare_View.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Napoli mercato Pignasecca",
+        "autore": "Fiore Silvestro Barbato",
+        "licenza": "CC BY-SA 2.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Napoli_mercato_Pignasecca.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Napoli. Il Vesuvio ripreso dalla SS. 162, presso il Centro Direzionale",
+        "autore": "Giuseppe Guida",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Napoli._Il_Vesuvio_ripreso_dalla_SS._162,_presso_il_Centro_Direzionale.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Olympic flame at opening ceremony 2004",
+        "autore": "I, Alterego , took this photo and release under the terms of the GNU Free Documentation License",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Olympic_flame_at_opening_ceremony_2004.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Ospedale dei Pellegrini",
+        "autore": "Sordelli",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Ospedale_dei_Pellegrini.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Panoramica dal lungomare di Napoli sul golfo",
+        "autore": "Horcrux",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Panoramica_dal_lungomare_di_Napoli_sul_golfo.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Piazza del Plebiscito at night Naples 2024",
+        "autore": "Furkan Akkurt",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Piazza_del_Plebiscito_at_night_Naples_2024.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Piazza-del-Plebiscito-Panoramica-14",
+        "autore": "Giorgio Visco",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Piazza-del-Plebiscito-Panoramica-14.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "PignaseccaviaPortamedina",
+        "autore": "IlSistemone",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:PignaseccaviaPortamedina.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "PioMonteMisericordiaNaples",
+        "autore": "IlSistemone",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:PioMonteMisericordiaNaples.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Porto di Torre Annunziata Area diportistica",
+        "autore": "Paskwiki",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Porto_di_Torre_Annunziata_Area_diportistica.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Reggia di Capodimonte 1 Broad",
+        "autore": "MentNFG",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Reggia_di_Capodimonte_1_Broad.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Rione sanità 1",
+        "autore": "Barrosh.m",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Rione_sanit%C3%A0_1.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Ritratto: Antonio Bassolino",
+        "autore": "Unknown author",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:BASSOLINO_Antonio.jpg",
+        "fonte": "ritratto fornito"
+      },
+      {
+        "titolo": "Ritratto: Luciano De Crescenzo",
+        "autore": "Augusto De Luca",
+        "licenza": "CC BY-SA 2.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Luciano_De_Crescenzo_-_foto_di_Augusto_De_Luca.jpg",
+        "fonte": "ritratto fornito"
+      },
+      {
+        "titolo": "Ritratto: Luciano De Crescenzo",
+        "autore": "Qi124680",
+        "licenza": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Decrescenzo1.jpg",
+        "fonte": "ritratto fornito"
+      },
+      {
+        "titolo": "Royal Palace of Naples at night 2024",
+        "autore": "Furkan Akkurt",
+        "licenza": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Royal_Palace_of_Naples_at_night_2024.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Spaccanapoli (17563953846)",
+        "autore": "Alpha 350 from Hungary",
+        "licenza": "CC BY 2.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Spaccanapoli_(17563953846).jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Spaccanapoli da s Elmo 1050131",
+        "autore": "Lalupa",
+        "licenza": "CC BY 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Spaccanapoli_da_s_Elmo_1050131.JPG",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Spaghetti alle vongole",
+        "autore": "Flickr user: [2] , retouched by AM",
+        "licenza": "CC BY 2.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Spaghetti_alle_vongole.jpg",
+        "fonte": "Wikimedia Commons"
+      },
+      {
+        "titolo": "Vesuvius from Naples at sunset",
+        "autore": "Massimo Finizio",
+        "licenza": "CC BY-SA 2.0 it",
+        "link": "https://commons.wikimedia.org/wiki/File:Vesuvius_from_Naples_at_sunset.jpg",
+        "fonte": "Wikimedia Commons"
+      }
+    ],
+    "foto_siti_ufficiali": [
+      {
+        "dominio": "asianapoli.it",
+        "nome": "ASIA Napoli",
+        "riga": "Foto: ASIA Napoli (asianapoli.it)"
+      },
+      {
+        "dominio": "comune.napoli.it",
+        "nome": "Comune di Napoli",
+        "riga": "Foto: Comune di Napoli (comune.napoli.it)"
+      },
+      {
+        "dominio": "dimatteofireworks.it",
+        "nome": "Di Matteo Fireworks Events",
+        "riga": "Foto: Di Matteo Fireworks Events (dimatteofireworks.it)"
+      },
+      {
+        "dominio": "piomontedellamisericordia.it",
+        "nome": "Pio Monte della Misericordia",
+        "riga": "Foto: Pio Monte della Misericordia (piomontedellamisericordia.it)"
+      },
+      {
+        "dominio": "santegidio.org",
+        "nome": "Comunità di Sant'Egidio",
+        "riga": "Foto: Comunità di Sant'Egidio (santegidio.org)"
+      }
+    ],
+    "generati": {
+      "immagini": 94,
+      "clip": 27,
+      "modello": "gpt_image_2_5",
+      "modello_clip": "seedance_2_0_mini"
+    },
+    "motion": 126,
+    "dati_mappe": []
+  },
+  "standard": 2,
+  "racconta": "Ogni 2 gennaio, del Capodanno a Napoli si contano solo i feriti. Poi c'è tutto il resto. In questo video la notte del 31 la passiamo a Napoli, ora per ora: un principe che faceva cantare i fuochi come uccelli e una ditta di Mugnano arrivata nel cielo delle Olimpiadi, il posto in più a tavola, la tombola, la famiglia di medici che da tre generazioni ripara le mani, la notte in cui la città si riprese piazza del Plebiscito, l'attesa davanti al Vesuvio e l'alba.",
+  "capitoli": [
+    {
+      "titolo": "La mattina del 31: un padre, centomila lire e una promessa",
+      "fonti": [
+        {
+          "testata": "fanpage.it",
+          "titolo": "Botti di Capodanno, a Napoli e provincia aumentano i feriti: da 36 del 2025 a 57 del 2026",
+          "data": "",
+          "url": "https://www.fanpage.it/napoli/botti-di-capodanno-a-napoli-e-provincia-aumentano-i-feriti-da-36-del-2025-a-57-del-2026/"
+        },
+        {
+          "testata": "internapoli.it",
+          "titolo": "FUOCHI GUIDATI AL COMPUTER, PRIMATO NAPOLETANOOlimpiadi di Atene: coreografie made in Mugnano | Internapoli.it",
+          "data": "",
+          "url": "https://internapoli.it/2735-fuochi-guidati-al-computer-primato-napoletanoolimpiadi-di-atene-coreografie-made-in-mugnano/"
+        },
+        {
+          "testata": "mario-amura.com",
+          "titolo": "Dove - Corriere della Sera - Il visual artist Mario Amura racconta il...",
+          "data": "",
+          "url": "https://mario-amura.com/en/?p=24789"
+        },
+        {
+          "testata": "velvetcinema.it",
+          "titolo": "32 dicembre, il film di Luciano De Crescenzo c’entra con questo periodo? — Velvet Cinema",
+          "data": "",
+          "url": "https://www.velvetcinema.it/2024/01/02/32-dicembre-il-film-di-luciano-de-crescenzo-centra-con-questo-periodo"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Raimondo di Sangro",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Raimondo_di_Sangro"
+        }
+      ]
+    },
+    {
+      "titolo": "Il pomeriggio: quelli che il fuoco lo sanno fare",
+      "fonti": [
+        {
+          "testata": "dimatteofireworks.it",
+          "titolo": "La storia - Di Matteo Fireworks Events",
+          "data": "",
+          "url": "https://www.dimatteofireworks.it/storia/"
+        },
+        {
+          "testata": "ilmondodisuk.com",
+          "titolo": "La mostra/ Cappella Sansevero & Off gallery: \"Haravec\", Daniela Pergreffi dà forma e sfumature agli esperimenti del principe inventore - il mondo di suk",
+          "data": "",
+          "url": "https://www.ilmondodisuk.com/?p=142015"
+        },
+        {
+          "testata": "internapoli.it",
+          "titolo": "FUOCHI GUIDATI AL COMPUTER, PRIMATO NAPOLETANOOlimpiadi di Atene: coreografie made in Mugnano | Internapoli.it",
+          "data": "",
+          "url": "https://internapoli.it/2735-fuochi-guidati-al-computer-primato-napoletanoolimpiadi-di-atene-coreografie-made-in-mugnano/"
+        },
+        {
+          "testata": "internapoli.it",
+          "titolo": "Festa del Sacro Cuore. Novità per i cantanti, i fuochi d'artificio e il palco",
+          "data": "",
+          "url": "https://internapoli.it/festa-sacro-cuore-gesu-mugnano-cantanti-palco-fuochi-dartificio/"
+        },
+        {
+          "testata": "mugnanostoria.blogspot.com",
+          "titolo": "MugnanoStoria: L'arte pirotecnica",
+          "data": "",
+          "url": "https://mugnanostoria.blogspot.com/p/larte-pirotecnica.html"
+        },
+        {
+          "testata": "museosansevero.it",
+          "titolo": "The Experiments of Raimondo di Sangro | Sansevero Chapel Museum",
+          "data": "",
+          "url": "https://www.museosansevero.it/experiments-and-inventions/?lang=en"
+        },
+        {
+          "testata": "nanosfireworks.gr",
+          "titolo": "Olympic Games 2004 - Nanos Fireworks",
+          "data": "",
+          "url": "https://nanosfireworks.gr/product/olympic-games/"
+        },
+        {
+          "testata": "pirovagando.it",
+          "titolo": "Pirotecnica F.lli SCHIATTARELLA da Mugnano (Na) – Pirovagando",
+          "data": "",
+          "url": "https://www.pirovagando.it/pirotecnici/pirotecnica-flli-schiattarella-da-mugnano-na/"
+        },
+        {
+          "testata": "quartierespiaggiarecco.it",
+          "titolo": "I fuochi d’artificio",
+          "data": "",
+          "url": "http://www.quartierespiaggiarecco.it/lo-spettacolo-pirotecnico/"
+        },
+        {
+          "testata": "sagradelfuoco.it",
+          "titolo": "Fire masters",
+          "data": "",
+          "url": "https://www.sagradelfuoco.it/index.php?Itemid=70&id=220&option=com_content&view=article"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Raimondo di Sangro",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Raimondo_di_Sangro"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Cristo velato",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Cristo_velato"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Mugnano di Napoli",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Mugnano_di_Napoli"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "2004 Summer Olympics opening ceremony",
+          "data": "",
+          "url": "https://en.wikipedia.org/wiki/2004_Summer_Olympics_opening_ceremony"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Groupe F",
+          "data": "",
+          "url": "https://en.wikipedia.org/wiki/Groupe_F"
+        }
+      ]
+    },
+    {
+      "titolo": "La sera: un posto in più a tavola",
+      "fonti": [
+        {
+          "testata": "agi.it",
+          "titolo": "Il 'cenone dei 7', l'antica tradizione campana in disuso",
+          "data": "",
+          "url": "https://www.agi.it/cronaca/news/2025-12-31/cenone-capodanno-povero-napoli-34872873/"
+        },
+        {
+          "testata": "archive.santegidio.org",
+          "titolo": "Il Capodanno della comunità di Sant'Egidio | RASSEGNA STAMPA | Comunità di Sant'Egidio",
+          "data": "",
+          "url": "https://archive.santegidio.org/index.php?staticURL=pageID%2F64%2FlangID%2Fit%2FitemID%2F6063%2FRASSEGNA-STAMPA.html"
+        },
+        {
+          "testata": "liberoricercatore.it",
+          "titolo": "Canzone de lo Capo d'Anno - Libero Ricercatore",
+          "data": "",
+          "url": "https://www.liberoricercatore.it/canzone-de-lo-capo-danno/"
+        },
+        {
+          "testata": "napolitoday.it",
+          "titolo": "Cosa cantavano nei secoli scorsi a Capodanno i napoletani FacebookWhatsAppFacebookTwitterWhatsAppEmail",
+          "data": "",
+          "url": "https://www.napolitoday.it/guida/famiglia/canzone-capodanno-napoli-tradizioni.html"
+        },
+        {
+          "testata": "santegidio.org",
+          "titolo": "Napoli, la rete della solidarietà per clochard e detenuti: «Pasti e cure agli ultimi» - RASSEGNA STAMPA - COMUNITÀ DI SANT'EGIDIO",
+          "data": "",
+          "url": "https://www.santegidio.org/pageID/30468/langID/it/itemID/61977/Napoli-la-rete-della-solidariet%C3%A0-per-clochard-e-detenuti-Pasti-e-cure-agli-ultimi.html"
+        },
+        {
+          "testata": "santegidio.org",
+          "titolo": "I numeri della mensa di Sant'Egidio a Napoli. 8 pranzi, 750 poveri e 300 volontari - RASSEGNA STAMPA - COMUNITÀ DI SANT'EGIDIO",
+          "data": "",
+          "url": "https://www.santegidio.org/pageID/30468/langID/it/itemID/66701/I-numeri-della-mensa-di-Sant-Egidio-a-Napoli-8-pranzi-750-poveri-e-300-volontari.html"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Tombola",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Tombola"
+        }
+      ]
+    },
+    {
+      "titolo": "Le undici: la famiglia che ripara le mani",
+      "fonti": [
+        {
+          "testata": "ilmattino.it",
+          "titolo": "Napoli, Francesco Caruso compie 80 anni: con lui è nata la Chirurgia della mano al Vecchio Pellegrini",
+          "data": "",
+          "url": "https://www.ilmattino.it/napoli/cronaca/francesco_caruso_compie_80_anni_nata_la_chirurgia_mano_al_vecchio_pellegrini-9145361.html"
+        },
+        {
+          "testata": "ilmattino.it",
+          "titolo": "«Capodanno sicuro», dall'ospedale Pellegrini la campagna anti botti del dottor Caruso",
+          "data": "",
+          "url": "https://www.ilmattino.it/napoli/cronaca/ne_proprio_sicuro_no_ai_botti_festeggia_capodanno_modo_corretto_volantini_manifesti_la_campagna_ortopedico_caruso-5671525.html"
+        },
+        {
+          "testata": "ilmattino.it",
+          "titolo": "Botti illegali, prima vittima dei fuochi: raccoglie un petardo e perde 4 dita",
+          "data": "",
+          "url": "https://www.ilmattino.it/napoli/cronaca/napoli_feriti_botti_capodanno-9254073.html"
+        }
+      ]
+    },
+    {
+      "titolo": "Il conto alla rovescia: quando Napoli si riprese la piazza",
+      "fonti": [
+        {
+          "testata": "angeloforgione.com",
+          "titolo": "Capodanno in piazza, tradizione nata a Napoli, Roma e Bologna | il Blog di ANGELO FORGIONE",
+          "data": "",
+          "url": "https://angeloforgione.com/2015/12/31/capodanno_piazza/"
+        },
+        {
+          "testata": "comune.napoli.it",
+          "titolo": "Capodanno a Napoli, il Plebiscito si accende con Marco Mengoni e Angelina Mango - Comune di Napoli",
+          "data": "",
+          "url": "https://www.comune.napoli.it/novita/capodanno-a-napoli-il-plebiscito-si-accende-con-marco-mengoni-e-angelina-mango/"
+        },
+        {
+          "testata": "comune.napoli.it",
+          "titolo": "Capodanno a Napoli 2026/2027 - Comune di Napoli",
+          "data": "",
+          "url": "https://www.comune.napoli.it/vivere-il-comune/eventi/capodanno-a-napoli-2026-2027/"
+        },
+        {
+          "testata": "fanpage.it",
+          "titolo": "Capodanno a Napoli, Plebiscito piena per il concerto con Elodie e Serena Brancale nonostante il freddo",
+          "data": "",
+          "url": "https://www.fanpage.it/napoli/capodanno-a-napoli-plebiscito-piena-per-il-concerto-con-elodie-e-serena-brancale-nonostante-il-freddo/"
+        },
+        {
+          "testata": "feste-italiane.it",
+          "titolo": "Capodanno in piazza: com'è nato a Napoli, Roma e Bologna — Feste Italiane",
+          "data": "",
+          "url": "https://www.feste-italiane.it/capodanno/eventi/da-quando-si-fa-il-capodanno-in-piazza/"
+        },
+        {
+          "testata": "ilnapoletano.org",
+          "titolo": "La macarena di fine millennio | Il Napoletano",
+          "data": "",
+          "url": "https://ilnapoletano.org/2016/05/la-macarena-di-fine-millennio/"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Piazza del Plebiscito",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Piazza_del_Plebiscito"
+        }
+      ]
+    },
+    {
+      "titolo": "Mezzanotte: il Vesuvio sta a guardare",
+      "fonti": [
+        {
+          "testata": "dols.it",
+          "titolo": "Napoli Explosion. E la fotografia fa i fuochi d’artificio",
+          "data": "",
+          "url": "https://dols.it/?p=68718"
+        },
+        {
+          "testata": "feste-italiane.it",
+          "titolo": "Piatti dalla finestra a Capodanno: i cocci di Napoli — Feste Italiane",
+          "data": "",
+          "url": "https://www.feste-italiane.it/capodanno/tradizioni/buttare-i-piatti-dalla-finestra-a-capodanno/"
+        },
+        {
+          "testata": "ilgiornale.it",
+          "titolo": "I riti dell«urtimo de lanno» – il Giornale",
+          "data": "",
+          "url": "https://www.ilgiornale.it/news/i-riti-dell-urtimo-de-l-anno.html"
+        },
+        {
+          "testata": "ilmattino.it",
+          "titolo": "Museo di Capodimonte, una mostra con i fuochi di artificio",
+          "data": "",
+          "url": "https://www.ilmattino.it/cultura/arte/museo_capodimonte_napoli_mostra_con_i_fuochi_di_artificio_mario_amura-7815952.html"
+        },
+        {
+          "testata": "mario-amura.com",
+          "titolo": "Dove - Corriere della Sera - Il visual artist Mario Amura racconta il...",
+          "data": "",
+          "url": "https://mario-amura.com/en/?p=24789"
+        },
+        {
+          "testata": "mario-amura.com",
+          "titolo": "Paesaggio civile. Napoli Explosion di Mario Amura",
+          "data": "",
+          "url": "https://mario-amura.com/en/?p=21982"
+        },
+        {
+          "testata": "mario-amura.com",
+          "titolo": "TRECCANI - Con Napoli Explosion il reportage si fa arte",
+          "data": "",
+          "url": "https://mario-amura.com/en/?p=25042"
+        },
+        {
+          "testata": "napex.art",
+          "titolo": "Napoli Explosion di Mario Amura",
+          "data": "",
+          "url": "https://napex.art/"
+        },
+        {
+          "testata": "quotidianodelsud.it",
+          "titolo": "Napoli Explosion: Il rito del Capodanno diventa arte al Real Albergo dei Poveri - Il Quotidiano del Sud",
+          "data": "",
+          "url": "https://www.quotidianodelsud.it/campania/napoli/arte/beni-culturali/2026/02/24/napoli-explosion-il-rito-del-capodanno-diventa-arte-al-real-albergo-dei-poveri"
+        },
+        {
+          "testata": "wetheitalians.com",
+          "titolo": "\"Napoli explosion\", a hymn of the city of Naples to itself",
+          "data": "",
+          "url": "https://wetheitalians.com/news/napoli-explosion-hymn-city-naples-itself"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Vesuvio",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Vesuvio"
+        },
+        {
+          "testata": "Wikipedia",
+          "titolo": "Pio Monte della Misericordia",
+          "data": "",
+          "url": "https://it.wikipedia.org/wiki/Pio_Monte_della_Misericordia"
+        }
+      ]
+    },
+    {
+      "titolo": "L'alba: quello che il giornale non scrive",
+      "fonti": [
+        {
+          "testata": "agi.it",
+          "titolo": "Botti di Capodanno: 28 feriti e un morto a Roma",
+          "data": "",
+          "url": "https://www.agi.it/cronaca/news/2026-01-01/botti-capodanno-feriti-bilancio-34887840/"
+        },
+        {
+          "testata": "cronachedellacampania.it",
+          "titolo": "New Year's Eve in Naples, over 600 tons of waste collected: 1.400 operators on the scene.New Year's Eve in Naples, over 600 tons of waste collected: 1.400 operators on the scene.",
+          "data": "",
+          "url": "https://en.cronachedellacampania.it/2026/01/capodanno-napoli-raccolte-oltre-600-tonnellate-di-rifiuti/"
+        },
+        {
+          "testata": "fanpage.it",
+          "titolo": "Botti di Capodanno, a Napoli e provincia aumentano i feriti: da 36 del 2025 a 57 del 2026",
+          "data": "",
+          "url": "https://www.fanpage.it/napoli/botti-di-capodanno-a-napoli-e-provincia-aumentano-i-feriti-da-36-del-2025-a-57-del-2026/"
+        },
+        {
+          "testata": "ilmattino.it",
+          "titolo": "Botti illegali, prima vittima dei fuochi: raccoglie un petardo e perde 4 dita",
+          "data": "",
+          "url": "https://www.ilmattino.it/napoli/cronaca/napoli_feriti_botti_capodanno-9254073.html"
+        },
+        {
+          "testata": "mario-amura.com",
+          "titolo": "TRECCANI - Con Napoli Explosion il reportage si fa arte",
+          "data": "",
+          "url": "https://mario-amura.com/en/?p=25042"
+        },
+        {
+          "testata": "napolitoday.it",
+          "titolo": "Morti e feriti di Capodanno riportano Napoli negli anni buiFacebookTwitterWhatsAppFacebookTwitterWhatsAppEmailFacebookTwitterWhatsApp",
+          "data": "",
+          "url": "https://www.napolitoday.it/blog/cattivi-pensieri/morti-feriti-botti-capodanno-2024-napoli.html"
+        },
+        {
+          "testata": "velvetcinema.it",
+          "titolo": "32 dicembre, il film di Luciano De Crescenzo c’entra con questo periodo? — Velvet Cinema",
+          "data": "",
+          "url": "https://www.velvetcinema.it/2024/01/02/32-dicembre-il-film-di-luciano-de-crescenzo-centra-con-questo-periodo"
+        },
+        {
+          "testata": "wetheitalians.com",
+          "titolo": "\"Napoli explosion\", a hymn of the city of Naples to itself",
+          "data": "",
+          "url": "https://wetheitalians.com/news/napoli-explosion-hymn-city-naples-itself"
+        }
+      ]
+    }
+  ],
+  "fonti_generali": [
+    {
+      "testata": "Wikipedia",
+      "titolo": "32 dicembre",
+      "data": "",
+      "url": "https://it.wikipedia.org/wiki/32_dicembre"
+    },
+    {
+      "testata": "ilroma.net",
+      "titolo": "Caruso, pioniere della chirurgia della mano - Il Roma",
+      "data": "",
+      "url": "https://www.ilroma.net/news/rubrica-type/284851/caruso-pioniere-della-chirurgia-della-mano.html"
+    }
+  ],
+  "righe_tolte": [],
+  "numero": "75",
+  "regione": "Campania",
+  "pubblica": true
+}
